@@ -1,6 +1,6 @@
 # MSI-MPSoC WIKI
 
-Master Slave Interface (MSI) is a model of communication where one device has unidirectional control over other devices. A master is selected from a group of eligible devices, with the other devices acting in the role of slaves. The ARM Advanced Microcontroller Bus Architecture (AMBA) is an open-standard, on-chip interconnect specification for the connection and management of functional blocks.
+Master Slave Interface (MSI) is a model of communication where one device has unidirectional control over other devices. A master is selected from a group of eligible devices, with the other devices acting in the role of slaves. The ARM Advanced Microcontroller Bus Architecture (AMBA) and Wishbone Bus are an open-standard, on-chip interconnect specification for the connection and management of functional blocks.
 
 
 ## Instruction INPUTS/OUTPUTS AMBA3 AHB-Lite Bus
@@ -38,7 +38,7 @@ Master Slave Interface (MSI) is a model of communication where one device has un
 | `iwe`   |    1   |   Input   | Write enable input              |
 | `istb`  |    1   |   Input   | Strobe signal/Core select input |
 | `icyc`  |    1   |   Input   | Valid bus cycle input           |
-| `iack`  |    1   |   Output  | Bys cycle acknowledge output    |
+| `iack`  |    1   |   Output  | Bus cycle acknowledge output    |
 | `ierr`  |    1   |   Output  | Bus cycle error output          |
 | `iint`  |    1   |   Output  | Interrupt signal output         |
 
@@ -78,6 +78,6 @@ Master Slave Interface (MSI) is a model of communication where one device has un
 | `dwe`   |    1   |   Input   | Write enable input              |
 | `dstb`  |    1   |   Input   | Strobe signal/Core select input |
 | `dcyc`  |    1   |   Input   | Valid bus cycle input           |
-| `dack`  |    1   |   Output  | Bys cycle acknowledge output    |
+| `dack`  |    1   |   Output  | Bus cycle acknowledge output    |
 | `derr`  |    1   |   Output  | Bus cycle error output          |
 | `dint`  |    1   |   Output  | Interrupt signal output         |
