@@ -1,12 +1,12 @@
 # MSI-MPSoC WIKI
 
-A Master Slave Interface (MSI) is a model of communication where one device has unidirectional control over other devices. A master is selected from a group of eligible devices, with the other devices acting in the role of slaves. The ARM Advanced Microcontroller Bus Architecture (AMBA) and Wishbone Bus are an open-standard, on-chip interconnect specification for the connection and management of functional blocks.
+A Master Slave Interface (MSI) is a model of communication where one device has unidirectional control over other devices. A master is selected from a group of eligible devices, with the other devices acting in the role of slaves. The ARM Advanced Microcontroller Bus Architecture (AMBA) is an open-standard, on-chip interconnect specification for the connection and management of functional blocks.
 
 
 ## Instruction INPUTS/OUTPUTS AMBA3 AHB-Lite Bus
 
 | Port         |  Size  | Direction | Description                                           |
-| -------------| ------ | --------- | ----------------------------------------------------- |
+| ------------ | ------ | --------- | ----------------------------------------------------- |
 | `HRESETn`    |    1   |   Input   | Asynchronous active low reset                         |
 | `HCLK`       |    1   |   Input   | System clock input                                    |
 |              |        |           |                                                       |
@@ -27,7 +27,7 @@ A Master Slave Interface (MSI) is a model of communication where one device has 
 ## Instruction INPUTS/OUTPUTS Wishbone Bus
 
 | Port    |  Size  | Direction | Description                     |
-| --------| ------ | --------- | ------------------------------- |
+| ------- | ------ | --------- | ------------------------------- |
 | `rst`   |    1   |   Input   | Synchronous, active high        |
 | `clk`   |    1   |   Input   | Master clock                    |
 |         |        |           |                                 |
@@ -46,7 +46,7 @@ A Master Slave Interface (MSI) is a model of communication where one device has 
 ## Data INPUTS/OUTPUTS AMBA3 AHB-Lite Bus
 
 | Port         |  Size  | Direction | Description                                           |
-| -------------| ------ | --------- | ----------------------------------------------------- |
+| ------------ | ------ | --------- | ----------------------------------------------------- |
 | `HRESETn`    |    1   |   Input   | Asynchronous active low reset                         |
 | `HCLK`       |    1   |   Input   | System clock input                                    |
 |              |        |           |                                                       |
@@ -67,7 +67,7 @@ A Master Slave Interface (MSI) is a model of communication where one device has 
 ## Data INPUTS/OUTPUTS Wishbone Bus
 
 | Port    |  Size  | Direction | Description                     |
-| --------| ------ | --------- | ------------------------------- |
+| ------- | ------ | --------- | ------------------------------- |
 | `rst`   |    1   |   Input   | Synchronous, active high        |
 | `clk`   |    1   |   Input   | Master clock                    |
 |         |        |           |                                 |
