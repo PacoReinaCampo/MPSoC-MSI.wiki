@@ -1,8 +1,8 @@
-# MPI-MPSoC WIKI
+# MSI-MPSoC WIKI
 
 ## Definition
 
-A Message Passing Interface (MPI) uses an object model to distinguish the general function from the specific implementations. The invoking program sends a message and relies on the object to select and execute the appropriate code. Using an intermediate layer essentially falls into two categories: encapsulation and distribution. Objects should be able to invoke services on other objects without knowing or caring about how those services are implemented.
+A Master Slave Interface (MSI) is a model of communication where one device has unidirectional control over other devices. A master is selected from a group of eligible devices, with the other devices acting in the role of slaves. The ARM Advanced Microcontroller Bus Architecture (AMBA) is an open-standard, on-chip interconnect specification for the connection and management of functional blocks.
 
 ## Open Source Tools
 
